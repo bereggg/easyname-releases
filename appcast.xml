@@ -6,6 +6,17 @@
         <description>EasyName updates</description>
         <language>en</language>
         <item>
+            <title>EasyName 1.0.1</title>
+            <pubDate>Mon, 23 Nov 2026 08:04:32 +0000</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>What's new in 1.0.1</h3><ul><li>Never rename: choose instruments or plug-ins that Naming and Live mode must leave alone (Settings &gt; Plugins)</li><li>Faster, steadier Naming: timeouts adapt to your Mac's speed</li><li>Uninstall EasyName from inside the app</li><li>Security hardening: stronger integrity and licence checks</li></ul>]]></description>
+            <enclosure url="https://github.com/bereggg/easyname-releases/releases/download/v1.0.1/EasyName-1.0.1.zip"
+                       type="application/octet-stream"
+                       sparkle:edSignature="YneMwi6a8laCh/m84UN2Zydcxb4I4DYZc4EsLyla8PKvZw2njKAUHsO96bPJjX9dAd4doNc7YBVvCqHOmYEfBQ==" length="6256546" />
+        </item>
+        <item>
             <title>EasyName 1.0.0</title>
             <pubDate>Sun, 22 Nov 2026 23:29:46 +0000</pubDate>
             <sparkle:version>2</sparkle:version>
