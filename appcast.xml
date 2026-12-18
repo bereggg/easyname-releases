@@ -6,6 +6,17 @@
         <description>EasyName updates</description>
         <language>en</language>
         <item>
+            <title>EasyName 1.0.2</title>
+            <pubDate>Fri, 18 Dec 2026 13:48:44 +0000</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>What's new in 1.0.2</h3><ul><li>Logic 13 support: Naming, Live, icons and instrument keys work on Logic 13</li><li>Naming does every track in one pass: audio, summing stacks and typed names get your style, and Undo takes a whole Naming back, icons too</li><li>Kontakt 5 - 8: names come from the instrument you loaded, faster in Live (about 1.5 s)</li><li>Name Rules: every track of a multi-file drop is named, duplicates get the next number, your view never scrolls</li><li>Rename Tracks window: faster, cleans names like "Audio_13", stays above the main window when it is pinned</li><li>Instrument keys: Preset or Plug-in only for each key, and the new track gets the key's name</li><li>Set Icons Only: give tracks their icons from the names they have now (Icons tab)</li><li>More instruments read right: Addictive Drums 2, MODO BASS, Kick 3, Twin 3, Super 808, Visco, Serum, Omnisphere, UADx and others</li><li>User Manual in the menus</li><li>Steadier screen capture on macOS 26, with fewer screen-access prompts</li><li>Updates never interrupt a rename: they wait until EasyName is done in Logic</li></ul>]]></description>
+            <enclosure url="https://github.com/bereggg/easyname-releases/releases/download/v1.0.2/EasyName-1.0.2.zip"
+                       type="application/octet-stream"
+                       sparkle:edSignature="zLimZAwblmMc8kjUcF3EyGSm+vjh1M6ORVcBX1pftE84w1xl/ujHVydNapJVDTW7p4AmdcCx2bKsWH1nFbIADg==" length="14999104" />
+        </item>
+        <item>
             <title>EasyName 1.0.0</title>
             <pubDate>Thu, 03 Dec 2026 01:39:41 +0000</pubDate>
             <sparkle:version>5</sparkle:version>
