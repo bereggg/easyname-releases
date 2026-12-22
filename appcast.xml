@@ -6,6 +6,17 @@
         <description>EasyName updates</description>
         <language>en</language>
         <item>
+            <title>EasyName 1.0.5</title>
+            <pubDate>Tue, 22 Dec 2026 13:13:05 +0000</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>What's new in 1.0.5</h3><ul><li>Ableton Live support</li><li>Rhapsody player support</li><li>License key pastes cleanly</li></ul>]]></description>
+            <enclosure url="https://github.com/bereggg/easyname-releases/releases/download/v1.0.5/EasyName-1.0.5.zip"
+                       type="application/octet-stream"
+                       sparkle:edSignature="4+KZm+9OAV8hYpu4WQWtUXsBFnKrfJGppnIIzDTlrsDmGfWY/W3ObfLo5HI8M/1ijz1Ax+tfrpM6pHPz+Ei6Cw==" length="15261045" />
+        </item>
+        <item>
             <title>EasyName 1.0.4</title>
             <pubDate>Mon, 21 Dec 2026 19:52:49 +0000</pubDate>
             <sparkle:version>11</sparkle:version>
